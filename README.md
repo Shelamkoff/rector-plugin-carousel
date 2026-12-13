@@ -10,6 +10,6 @@ This package uses [`@shelamkoff/rector-renderer-carousel`](https://github.com/Sh
 - `@shelamkoff/rector-plugin-carousel` — JavaScript module and TypeScript declarations.
 - `@shelamkoff/rector-plugin-carousel/styles.css` — Stylesheet.
 
-[Original carousel source and integration tests](https://github.com/Shelamkoff/rector-distribution/tree/738f6958baefc862f97d9ccd217af6fab79353fd/plugins/carousel)
+[Package source](./src) · [Integration tests](https://github.com/Shelamkoff/editor/tree/master/docs/tests/integration)
 
 [MIT license](LICENSE)

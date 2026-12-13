@@ -37,7 +37,7 @@ export function createCarouselSettingsDrawer({ wrapper, trigger, signal, title, 
   heading.textContent = title
   const closeButton = document.createElement('button')
   closeButton.type = 'button'
-  closeButton.className = 'oe-settings-drawer__close locus-dialog__close'
+  closeButton.className = 'oe-settings-drawer__close locus-dialog__close oe-plugin-action oe-action-btn--icon'
   closeButton.setAttribute('aria-label', closeLabel)
   setTrustedHtml(closeButton, closeIcon)
   closeButton.querySelector('svg')?.setAttribute('aria-hidden', 'true')
@@ -65,6 +65,7 @@ export function createCarouselSettingsDrawer({ wrapper, trigger, signal, title, 
   backdrop.addEventListener('mousedown', event => event.preventDefault(), listeners)
   backdrop.addEventListener('click', () => close(), listeners)
   dialog.addEventListener('keydown', event => {
+    if (event.isComposing || event.keyCode === 229) return
     if (event.key === 'Escape') {
       event.preventDefault()
       event.stopPropagation()
