@@ -7,9 +7,9 @@ import { retainControlFocus } from '../shared/retainControlFocus.js'
 import { appendAdvancedSettings } from './advancedSettings.js'
 import { carouselLabel } from './settingsFields.js'
 
-/** @typedef {import('../../shared/blockDataTypes.js').CarouselData} CarouselData */
-/** @typedef {import('../../shared/blockDataTypes.js').CarouselSlide} CarouselSlide */
-/** @typedef {import('../../plugin-kit/types').SettingsPanelContext<CarouselData>} SettingsContext */
+/** @typedef {import('@shelamkoff/rector-model/shared/blockDataTypes.js').CarouselData} CarouselData */
+/** @typedef {import('@shelamkoff/rector-model/shared/blockDataTypes.js').CarouselSlide} CarouselSlide */
+/** @typedef {import('@shelamkoff/rector-model/plugin-kit/types').SettingsPanelContext<CarouselData>} SettingsContext */
 /** @typedef {HTMLInputElement | HTMLTextAreaElement} TextControl */
 
 /** @typedef {{
@@ -19,7 +19,7 @@ import { carouselLabel } from './settingsFields.js'
  * focusOwner?:HTMLElement,
  * basicFocusOwner?:HTMLElement,
  * updateBasicData?:SettingsContext['updateData'],
- * runtimePresets?:import('../../renderer/carouselTypes.js').CarouselRendererConfig['runtimePresets'],
+ * runtimePresets?:import('@shelamkoff/rector-renderer-carousel/types').CarouselRendererConfig['runtimePresets'],
  * preview?:{contentStyles?:readonly string[],t?:(key:string,fallback?:string)=>string,injectStyles?:boolean},
  * }} CarouselSettingsOptions */
 

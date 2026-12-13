@@ -4,8 +4,8 @@ import { createContentStyleScope } from '@shelamkoff/rector-model/shared/content
 import { parseInline } from '@shelamkoff/rector-model/shared/sanitize/parseInline.js'
 import { acquireContentStyles, acquireStyleUrls } from '@shelamkoff/rector-model/shared/styleRegistry.js'
 
-/** @typedef {import('../../shared/blockDataTypes.js').CarouselData} CarouselData */
-/** @typedef {import('../../renderer/carouselTypes.js').CarouselRendererConfig['runtimePresets']} RuntimePresets */
+/** @typedef {import('@shelamkoff/rector-model/shared/blockDataTypes.js').CarouselData} CarouselData */
+/** @typedef {import('@shelamkoff/rector-renderer-carousel/types').CarouselRendererConfig['runtimePresets']} RuntimePresets */
 
 /**
  * Render a disposable, read-only playback of a settings draft in its container.

@@ -23,15 +23,15 @@ import { createMediaDropzone } from '../shared/mediaDropzone.js'
 import { createCarouselSettingsDrawer } from './settingsDrawer.js'
 import { ICON, ICON_SETTINGS, ICON_REPLACE, ICON_CHEVRON, ICON_BACK, ICON_UPLOAD, ICON_URL, ICON_CODE, ICON_TRASH, ICON_PREVIOUS, ICON_NEXT } from './icons.js'
 
-/** @import { BlockPluginDefinition, ConversionCapability, DataTask, PasteCapability, SettingsPanelContext } from '../../plugin-kit/types.js' */
-/** @import { CarouselData } from '../../shared/blockDataTypes.js' */
+/** @import { BlockPluginDefinition, ConversionCapability, DataTask, PasteCapability, SettingsPanelContext } from '@shelamkoff/rector-model/plugin-kit/types' */
+/** @import { CarouselData } from '@shelamkoff/rector-model/shared/blockDataTypes.js' */
 
 const settingsStyles=new URL('./calyth-settings.css?no-inline', import.meta.url).href
 const editorStyles=new URL('./carousel.css?no-inline', import.meta.url).href
 const sourceEditorStyles=new URL('../shared/sourceEditor.css?no-inline', import.meta.url).href
 
 /**
- * @typedef {import('../../shared/blockDataTypes.js').CarouselSlide} Slide
+ * @typedef {import('@shelamkoff/rector-model/shared/blockDataTypes.js').CarouselSlide} Slide
  * @typedef {(file:File,context:{signal:AbortSignal})=>Promise<{url:string,poster?:string}>} UploadFn
  * @typedef {{label:string,icon?:string,handler:(context:{signal:AbortSignal})=>Promise<Slide[]|null>}} SourceAction
  */
@@ -83,8 +83,8 @@ function loadCarouselSettings(context,options){
 /**
  * Create an immutable mixed-media Carousel block definition with optional upload and custom source actions.
  * @param {{uploadFile?:UploadFn,actions?:SourceAction[],injectStyles?:boolean,css?:string,
- *   runtimePresets?:import('../../renderer/carouselTypes.js').CarouselRendererConfig['runtimePresets']}} [config]
- * @returns {import('../../plugin-kit/types').BlockPluginDefinition<any>}
+ *   runtimePresets?:import('@shelamkoff/rector-renderer-carousel/types').CarouselRendererConfig['runtimePresets']}} [config]
+ * @returns {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginDefinition<any>}
  */
 export function createCarouselPlugin(config={}){
   if(!config||typeof config!=='object'||Array.isArray(config))throw new TypeError('Carousel configuration must be an object')

@@ -2,8 +2,8 @@ import type {} from './locale/keys.js'
 /**
  * Create an immutable mixed-media Carousel block definition with optional upload and custom source actions.
  * @param {{uploadFile?:UploadFn,actions?:SourceAction[],injectStyles?:boolean,css?:string,
- *   runtimePresets?:import('../../renderer/carouselTypes.js').CarouselRendererConfig['runtimePresets']}} [config]
- * @returns {import('../../plugin-kit/types.js').BlockPluginDefinition<any>}
+ *   runtimePresets?:import('@shelamkoff/rector-renderer-carousel/types').CarouselRendererConfig['runtimePresets']}} [config]
+ * @returns {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginDefinition<any>}
  */
 export function createCarouselPlugin(config?: {
     uploadFile?: UploadFn;

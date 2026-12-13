@@ -3,7 +3,7 @@
 /** Own provisional URLs locally, transferring accepted ones to the editor
  * when its ownership port is available. Standalone hosts retain their URLs
  * until runtime destruction. Failed cleanup cannot strand the rest of the ledger.
- * @param {import('../../plugin-kit/types').BlockPluginRuntimeContext['adoptObjectURL']} [adopt]
+ * @param {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginRuntimeContext['adoptObjectURL']} [adopt]
  * @returns {Readonly<{create(owner:typeof URL, file:Blob):string, commit(url:string):void, release(url:string):void, destroy():void}>}
  */
 export function createObjectUrlLedger(adopt) {

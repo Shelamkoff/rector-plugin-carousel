@@ -9,8 +9,8 @@ import {
   slideLazyField, slideMetadataField, startIndex, thumbField,
 } from './settingsFields.js'
 
-/** @typedef {import('../../plugin-kit/types').SettingsPanelContext<import('../../shared/blockDataTypes.js').CarouselData>} SettingsContext */
-/** @typedef {import('../../shared/blockDataTypes.js').CarouselPluginSettings} PluginSettings */
+/** @typedef {import('@shelamkoff/rector-model/plugin-kit/types').SettingsPanelContext<import('@shelamkoff/rector-model/shared/blockDataTypes.js').CarouselData>} SettingsContext */
+/** @typedef {import('@shelamkoff/rector-model/shared/blockDataTypes.js').CarouselPluginSettings} PluginSettings */
 /** @typedef {PluginSettings[keyof PluginSettings]} PluginSetting */
 /** @typedef {import('./settingsFields.js').Field} Field */
 /** @typedef {Record<string, any>} Patch */
@@ -449,7 +449,7 @@ function renderAdvancedSettings(context, options, signal, slideId, onCommit) {
   form.append(feedback, actions)
   const active = () => !signal.aborted && form.isConnected && form.getClientRects().length > 0
 
-  const draft = (/** @type {Readonly<import('../../shared/blockDataTypes.js').CarouselData>} */ current) => {
+  const draft = (/** @type {Readonly<import('@shelamkoff/rector-model/shared/blockDataTypes.js').CarouselData>} */ current) => {
     const options = patch(current.options, { ...readFields(core, current.options), ...readBreakpoints(current.options.breakpoints) })
     /** @type {Partial<Record<keyof PluginSettings, unknown>>} */
     const changes = {}
